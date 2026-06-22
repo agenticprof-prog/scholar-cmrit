@@ -1,0 +1,14 @@
+
+streamlit
+fastapi
+uvicorn
+langgraph
+langchain
+langchain-community
+langchain-text-splitters
+faiss-cpu
+sentence-transformers
+pypdf
+groq
+pyngrok
+reportlab
